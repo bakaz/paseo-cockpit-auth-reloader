@@ -1,0 +1,14 @@
+{
+  "id": "cockpit-auth-reloader",
+  "name": "Cockpit Auth Reloader",
+  "description": "Reload open Codex and Antigravity sessions after a Cockpit account switch. Busy sessions wait for the current turn to finish.",
+  "translations": {
+    "zh-CN": {
+      "name": "Cockpit 会话重载",
+      "description": "Cockpit 切号后，重载已打开的 Codex 和 Antigravity 会话。运行中的会话等当前轮结束再重载。"
+    }
+  },
+  "requirements": {
+    "paseo": ">=0.23.0"
+  }
+}
