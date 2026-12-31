@@ -13,7 +13,7 @@ Cockpit Tools 切号后，Paseo 已打开的会话可能仍在使用原来的服
 Paseo 插件可以在沙箱外运行代码。请先检查固定版本的源码，确认信任后，在连接到目标主机的终端执行以下命令。
 
 ```sh
-paseo plugin add git:bakaz/paseo-cockpit-auth-reloader --ref v0.2.0
+paseo plugin add git:bakaz/paseo-cockpit-auth-reloader --ref v0.2.1
 paseo plugin ls cockpit-auth-reloader
 ```
 
@@ -21,9 +21,11 @@ paseo plugin ls cockpit-auth-reloader
 
 ## 如何使用
 
-1. 打开「设置 → Cockpit 会话重载」。有账号隔离要求的项目，请先检查排除列表。保存后对整台主机生效。
+1. 打开「设置 → 插件 → Cockpit Auth Reloader（Cockpit 会话重载）」。有账号隔离要求的项目，请先检查排除列表。保存后对整台主机生效。
 2. 在 Cockpit Tools 切换账号。Paseo 通知会汇总立即重载、等待本轮结束、自动续跑和失败的数量。主机的通知策略可能隐藏这条通知。
 3. 如果插件没识别到切号信号，可在命令中心选择「重载 Codex 会话」「重载 Antigravity 会话」或「重载 Codex 和 Antigravity 会话」。手动命令需要 `daemon.manage` 权限，即使启用了自动续跑也不会发消息。
+
+[查看英文设置页截图](assets/settings-en.png)
 
 | 设置 | 默认值 | 作用 |
 | --- | --- | --- |

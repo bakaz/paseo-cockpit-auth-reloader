@@ -13,7 +13,7 @@ Designed for Windows with Paseo 0.23.0 or newer on both host and client. Run the
 Paseo plugins run trusted code outside a sandbox. Review the pinned source before enabling plugins on a host. In a terminal connected to the intended daemon, run
 
 ```sh
-paseo plugin add git:bakaz/paseo-cockpit-auth-reloader --ref v0.2.0
+paseo plugin add git:bakaz/paseo-cockpit-auth-reloader --ref v0.2.1
 paseo plugin ls cockpit-auth-reloader
 ```
 
@@ -21,9 +21,11 @@ Check that the status is `running`. If plugins are disabled, a host administrato
 
 ## Use it
 
-1. Open **Settings → Cockpit Auth Reloader**. If the host contains projects that must stay on separate accounts, review exclusions before switching accounts. Save changes to apply them across the host.
+1. Open **Settings → Plugins → Cockpit Auth Reloader**. If the host contains projects that must stay on separate accounts, review exclusions before switching accounts. Save changes to apply them across the host.
 2. Switch accounts in Cockpit Tools. A Paseo notification summarizes reloads, deferred sessions, queued follow-ups and failures. It can be suppressed by host notification settings.
 3. If Cockpit did not emit a recognized signal, open the Command Center and choose **Reload Codex sessions**, **Reload Antigravity sessions** or **Reload Codex and Antigravity sessions**. These commands require `daemon.manage` and never send follow-ups, even with automatic continuation enabled.
+
+![Cockpit Auth Reloader settings in English](assets/settings-en.png)
 
 | Setting | Default | Effect |
 | --- | --- | --- |

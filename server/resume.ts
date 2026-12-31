@@ -1,4 +1,4 @@
-import type { PaseoAgentHandle } from "@getpaseo/client";
+import type { PaseoAgentHandle } from "./host";
 import type { Provider } from "../shared/contracts";
 import { report } from "./diagnostics";
 

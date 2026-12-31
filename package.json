@@ -1,7 +1,7 @@
 {
   "name": "paseo-cockpit-auth-reloader",
   "private": true,
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "Reload open Codex and Antigravity sessions in Paseo when Cockpit changes accounts.",
   "author": "bakaz",
   "license": "SEE LICENSE IN LICENSE",
@@ -14,6 +14,7 @@
     "OVERVIEW.md",
     "OVERVIEW.*.md",
     "README.zh-CN.md",
+    "assets/settings-en.png",
     "index.client.tsx",
     "index.server.ts",
     "client/",

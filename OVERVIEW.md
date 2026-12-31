@@ -6,7 +6,7 @@ Use Paseo 0.23.0 or later on the host and client. The plugin targets Windows. Ru
 
 ## Choose what runs
 
-In **Settings → Cockpit Auth Reloader**, changes apply to the whole host after you save.
+In **Settings → Plugins → Cockpit Auth Reloader**, changes apply to the whole host after you save.
 
 - **Watch Cockpit** is on by default. The plugin watches for new switch signals. It ignores existing log history at startup and coalesces signals for the same provider within nine seconds.
 - **Detect Codex identity changes** is off by default. Enable it only if Cockpit logs miss Codex switches and you trust the host with access to the local authentication file.

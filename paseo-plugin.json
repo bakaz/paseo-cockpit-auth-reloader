@@ -1,6 +1,7 @@
 {
   "id": "cockpit-auth-reloader",
   "name": "Cockpit Auth Reloader",
+  "media": ["assets/settings-en.png"],
   "description": "Reload open Codex and Antigravity sessions after a Cockpit account switch. Busy sessions wait for the current turn to finish.",
   "translations": {
     "zh-CN": {

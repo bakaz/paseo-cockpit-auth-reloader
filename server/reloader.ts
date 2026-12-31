@@ -1,5 +1,5 @@
-import type { PaseoAgent, PaseoApi } from "@getpaseo/client";
 import type { PluginHookEvents, PluginNotifications } from "@getpaseo/plugin/server";
+import type { PaseoAgent, PaseoApi } from "./host";
 import { providers, type Provider, type ReloadRequest, type Status, type Summary } from "../shared/contracts";
 import { defaults, inScope, type Preferences } from "../shared/preferences";
 import { canResume, idleQuota, latestErrors, providerMatches, recent, ResumeGuard, vetoed } from "./resume";
